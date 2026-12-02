@@ -1,0 +1,45 @@
+body {
+    margin: 0;
+    font-family: system-ui, sans-serif;
+    color: #222;
+    background: #fafafa;
+}
+
+main {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 1.5rem;
+}
+
+h1 { font-size: 1.4rem; }
+h2 { font-size: 1.1rem; margin-top: 2rem; }
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+}
+
+th, td {
+    padding: 0.45rem 0.75rem;
+    text-align: left;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.journal {
+    max-height: 24rem;
+    overflow-y: auto;
+}
+
+.badge {
+    padding: 0.1rem 0.5rem;
+    border-radius: 0.75rem;
+    font-size: 0.8rem;
+}
+
+.THINKING { background: #e8eefc; color: #2f4a8a; }
+.HUNGRY { background: #fdf0d5; color: #8a5a00; }
+.EATING { background: #def3e3; color: #1f6b34; }
+.DONE { background: #ececec; color: #555; }
+
+#connection { color: #a33; }
