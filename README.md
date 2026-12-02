@@ -198,3 +198,8 @@ docker compose up kafka
 ```
 
 Puis ajouter `--app.kafka.enabled=true` aux arguments du moniteur et des philosophes (broker : `localhost:9092`).
+
+Lucien BOYER
+Jean-Luc Maslanka
+Clément Beringer
+Jude Owona Assoumou
